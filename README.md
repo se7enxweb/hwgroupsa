@@ -93,3 +93,5 @@ Note: No kernel files were harmed during the development of this extension.
 (For more document and questions please visit http://github.com/holzweg/hwgroupsa)
 
 Tak!
+
+**Official status:** Officially Approved for Exponential 6.

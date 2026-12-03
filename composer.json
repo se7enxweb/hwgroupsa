@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/hwgroupsa",
+    "description": "eZPublish Group Site Access",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/hwgroupsa",
+    "authors": [
+        {
+            "name": "holzweg",
+            "homepage": "https://github.com/holzweg",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/hwgroupsa/issues",
+        "source": "https://github.com/se7enxweb/hwgroupsa"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "hwgroupsa",
+        "exponential-extension-name": "hwgroupsa",
+        "ezpublish-legacy-extension-name": "hwgroupsa"
+    }
+}
